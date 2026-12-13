@@ -1,0 +1,77 @@
+name: "Bug Report / Signaler un bug"
+description: "Report a bug or .docx/PDF fidelity issue in PageForge (EN / FR)"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue! You can write in **English or French**.
+        Merci pour votre signalement ! Vous pouvez rédiger en **français ou en anglais**.
+
+  - type: input
+    id: version
+    attributes:
+      label: "PageForge Version"
+      description: "Shown in the app header badge (e.g. v1.2.0)"
+      placeholder: "v1.2.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: "Operating System / Système"
+      options:
+        - "macOS (Apple Silicon)"
+        - "macOS (Intel)"
+        - "Windows 11"
+        - "Linux"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Area / Domaine"
+      options:
+        - ".docx Import / Export / Fidelity"
+        - "Editor / Page Mode / Tables / Formatting"
+        - "PDF Export (LibreOffice or Built-in Engine)"
+        - "Spellcheck / Mail Merge / Equations"
+        - "Secondary Formats (.odt, .rtf, .md, .html)"
+        - "Auto-Updater / Installation"
+        - "Other / Autre"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: libreoffice
+    attributes:
+      label: "Is LibreOffice installed? / LibreOffice installé ? (PDF issues)"
+      options:
+        - "Not applicable / Non concerné"
+        - "Yes / Oui"
+        - "No (using built-in PDF engine) / Non (moteur PDF intégré)"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Description & Steps to Reproduce / Description et étapes"
+      description: "What happened, what you expected, and how to reproduce the issue."
+      placeholder: |
+        1. Open document ...
+        2. Perform action ...
+        3. Observed behavior: ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: compat_report
+    attributes:
+      label: "Compatibility Report / Logs (optional)"
+      description: "Paste any Compatibility Report warnings or console errors if relevant."
+    validations:
+      required: false

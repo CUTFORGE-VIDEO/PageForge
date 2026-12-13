@@ -1,0 +1,26 @@
+{
+  "name": "@pageforge/spell",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Correcteur orthographique Hunspell-compatible (FR/EN/DE) et synonymes",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./node": "./src/node.ts",
+    "./browser": "./src/browser.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@pageforge/model": "workspace:*",
+    "dictionary-de": "^3.0.0",
+    "dictionary-en": "^4.0.0",
+    "dictionary-fr": "^3.0.0",
+    "nspell": "^2.1.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/nspell": "^2.1.6"
+  }
+}
